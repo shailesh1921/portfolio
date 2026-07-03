@@ -30,16 +30,21 @@ export default function HeroSection() {
       </FadeIn>
 
       {/* Hero Heading */}
-      <div className="overflow-hidden mt-6 sm:mt-4 md:-mt-5">
+      <div className="overflow-hidden mt-6 sm:mt-10 md:mt-12 text-center flex flex-col items-center justify-center w-full z-0 px-4">
         <FadeIn delay={0.15} y={40}>
-          <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-[14vw] sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw]">
-            Hi, i&apos;m shailesh
+          <h1 className="select-none flex flex-col items-center">
+            <span className="text-[#D7E2EA]/50 font-medium tracking-[0.25em] mb-1 sm:mb-2 block" style={{ fontSize: 'clamp(0.875rem, 2vw, 1.75rem)' }}>
+              HI, I&apos;M
+            </span>
+            <span className="hero-heading font-black tracking-tighter leading-[0.95] block uppercase" style={{ fontSize: 'clamp(2.2rem, 8.5vw, 8rem)' }}>
+              SHAILESH SINGH
+            </span>
           </h1>
         </FadeIn>
       </div>
 
       {/* Hero Portrait */}
-      <div className="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 sm:top-auto sm:translate-y-0 sm:bottom-0 z-10 w-[280px] sm:w-[360px] md:w-[440px] lg:w-[520px]">
+      <div className="absolute left-1/2 -translate-x-1/2 top-[55%] -translate-y-1/2 sm:top-auto sm:translate-y-0 sm:bottom-0 z-10 w-[260px] sm:w-[320px] md:w-[380px] lg:w-[440px]">
         <FadeIn delay={0.6} y={30}>
           <Magnet
             padding={150}
@@ -48,9 +53,9 @@ export default function HeroSection() {
             inactiveTransition="transform 0.6s ease-in-out"
           >
             <img
-              src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?w=800&q=80"
+              src="/shailesh.jpg"
               alt="Shailesh Singh"
-              className="w-full h-auto select-none pointer-events-none"
+              className="w-full h-[320px] sm:h-[400px] md:h-[480px] lg:h-[580px] object-cover object-top select-none pointer-events-none rounded-[2rem] border border-[#D7E2EA]/15 shadow-2xl shadow-black/80"
               draggable={false}
             />
           </Magnet>
